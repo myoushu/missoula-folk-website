@@ -796,3 +796,13 @@ body:has(.lightbox[open]) { overflow: hidden; }
 .support-donate .btn .icon { color: var(--red); width: 20px; height: 20px; }
 .support-donate .donate-note { margin: .9rem 0 0; color: #f3dcc9; }
 .support-donate .donate-note a { color: #fff; }
+
+/* quiet donate link under the homepage hero buttons */
+.hero-support { margin: 1rem 0 0; font-size: .98rem; }
+.hero-support a { display: inline-flex; align-items: center; gap: .4rem; min-height: 44px; padding: 0 .5rem; color: #0f2731; text-decoration: none; }
+.hero-support a span { color: var(--red); font-size: 1.1em; }
+.hero-support strong { text-decoration: underline; text-underline-offset: 3px; }
+.hero-support strong::after { content: " →"; text-decoration: none; display: inline-block; margin-left: .15em; transition: transform .15s; }
+.hero-support a:hover strong::after { transform: translateX(3px); }
+.hero-support a:hover { color: var(--ink); }
+@media (max-width: 640px) { .hero-support { margin-top: .5rem; font-size: .95rem; } }
