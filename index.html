@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Missoula Folklore Society · Contra, English Country &amp; Swing Dancing in Missoula, MT</title>
+  <meta name="description" content="Community folk dancing in Missoula, Montana: contra dances, English country dance, swing, classes, and the Bear Hug Mountain Festival. No partner or experience needed.">
+  <meta name="theme-color" content="#3394b9">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT@9..144,500..800,100&family=Figtree:ital,wght@0,400..800;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to main content</a>
+
+  <!-- ===== Header ===== -->
+  <header class="site-header" id="top">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top" aria-label="Missoula Folklore Society home">
+        <span class="brand-mark" aria-hidden="true">
+          <img src="assets/logo-banner.jpg" alt="">
+        </span>
+        <span class="brand-text">Missoula<br>Folklore Society</span>
+      </a>
+
+      <nav class="main-nav" id="main-nav" aria-label="Main">
+        <ul>
+          <li><a href="#upcoming">Dances</a></li>
+          <li><a href="#classes">Classes</a></li>
+          <li><a href="#new">New Here?</a></li>
+          <li><a href="#bearhug">Bear Hug</a></li>
+          <li><a href="#support">Volunteer</a></li>
+          <li><a href="#about">About</a></li>
+          <li class="nav-cta"><a class="btn btn-red" href="#support">Join / Renew</a></li>
+        </ul>
+      </nav>
+
+      <button class="menu-toggle" aria-expanded="false" aria-controls="main-nav">
+        <span class="menu-icon" aria-hidden="true"></span>
+        <span class="menu-label">Menu</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ===== Hero ===== -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-art">
+        <img src="assets/logo-banner.jpg" width="1500" height="619"
+             alt="Missoula Folklore Society: three magpies dancing hand in hand along the neck of a fiddle">
+      </div>
+      <div class="wrap hero-copy">
+        <h1 id="hero-title">Come dance with us!</h1>
+        <p class="lede">Contra, English country, swing &amp; more in Missoula, Montana.
+          <strong>No partner or experience needed</strong>: every dance is taught.</p>
+        <div class="hero-actions">
+          <a class="btn btn-ink" href="#upcoming">Upcoming dances</a>
+          <a class="btn btn-ghost" href="#new">First time?</a>
+        </div>
+      </div>
+      <svg class="strings" viewBox="0 0 1200 40" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M0 8 Q600 30 1200 8" />
+        <path d="M0 16 Q600 38 1200 16" />
+        <path d="M0 24 Q600 46 1200 24" />
+        <path d="M0 32 Q600 54 1200 32" />
+      </svg>
+    </section>
+
+    <!-- ===== Next dance ===== -->
+    <section class="next" aria-labelledby="next-title">
+      <div class="wrap">
+        <article class="next-card" id="next-card">
+          <!-- populated by script.js from the EVENTS list; static fallback below -->
+          <div class="next-date" aria-hidden="true">
+            <span class="dow">Fri</span><span class="day">11</span><span class="mon">Dec</span>
+          </div>
+          <div class="next-body">
+            <p class="eyebrow" id="next-title">Next dance</p>
+            <h2>English Country Dance</h2>
+            <p class="next-meta">Friday, Dec 11 · 7:00–9:00 PM · Elks Lodge, 2nd floor</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===== Upcoming ===== -->
+    <section class="section" id="upcoming" aria-labelledby="upcoming-title">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="upcoming-title">Upcoming dances</h2>
+          <a class="link-arrow" href="https://www.missoulafolk.org/calendar">Full calendar</a>
+        </div>
+
+        <div class="filters" role="group" aria-label="Filter by dance style">
+          <button class="chip is-on" data-filter="all" aria-pressed="true">All</button>
+          <button class="chip" data-filter="contra" aria-pressed="false">Contra</button>
+          <button class="chip" data-filter="english" aria-pressed="false">English Country</button>
+          <button class="chip" data-filter="swing" aria-pressed="false">Swing</button>
+          <button class="chip" data-filter="class" aria-pressed="false">Classes</button>
+        </div>
+
+        <ol class="event-list" id="event-list" aria-live="polite"></ol>
+
+        <p class="venue-note">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7Zm0 9.5A2.5 2.5 0 1 1 12 6a2.5 2.5 0 0 1 0 5.5Z"/></svg>
+          <span>Most dances are at the <strong>Elks Lodge, 2nd-floor ballroom, 112 N. Pattee St.</strong>
+          A few are at UM or Free Cycles, so check the venue on each event.</span>
+        </p>
+      </div>
+    </section>
+
+    <!-- ===== New here ===== -->
+    <section class="section section-cream" id="new" aria-labelledby="new-title">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="new-title">New here? Here's what to expect</h2>
+        </div>
+        <ul class="expect-grid">
+          <li>
+            <span class="expect-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8Zm7 0a3 3 0 1 0 0-6 3 3 0 0 0 0 6ZM9 13c-3.3 0-7 1.7-7 4v3h14v-3c0-2.3-3.7-4-7-4Zm7 0c-.5 0-1 0-1.6.1 1.6.9 2.6 2.2 2.6 3.9v3h5v-3c0-2.2-3.4-4-6-4Z"/></svg></span>
+            <h3>No partner needed</h3>
+            <p>Come solo, with friends, or bring the family. Singles, couples, students and all ages are welcome.</p>
+          </li>
+          <li>
+            <span class="expect-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 10v4a1 1 0 0 0 1 1h2l1 5h3l-1-5h1l8 4V5l-8 4H4a1 1 0 0 0-1 1Zm18 2a3 3 0 0 0-1.5-2.6v5.2A3 3 0 0 0 21 12Z"/></svg></span>
+            <h3>Everything is taught</h3>
+            <p>A caller walks everyone through each dance before the music starts, then keeps calling the figures.</p>
+          </li>
+          <li>
+            <span class="expect-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm1 10.4 3.5 3.5-1.4 1.4L11 13.2V6h2v6.4Z"/></svg></span>
+            <h3>Arrive by 7:15</h3>
+            <p>Contra nights start with a beginners' workshop at 7:30 PM. The dance runs 8:00 to 10:30.</p>
+          </li>
+          <li>
+            <span class="expect-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M2 6h20v12H2V6Zm2 2v8h16V8H4Zm8 1.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM5.5 10h2v4h-2v-4Zm11 0h2v4h-2v-4Z"/></svg></span>
+            <h3>$10 suggested</h3>
+            <p>Pay what you can. Cash and Venmo accepted; small bills help. We want you on the dance floor.</p>
+          </li>
+          <li>
+            <span class="expect-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2s-7 7.6-7 12.5a7 7 0 0 0 14 0C19 9.6 12 2 12 2Z"/></svg></span>
+            <h3>Bring a water bottle</h3>
+            <p>We're phasing out paper cups. Wear comfy shoes that won't mark the floor.</p>
+          </li>
+          <li>
+            <span class="expect-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 21s-7.5-4.6-9.5-9.2C1 8.3 3.2 4.5 7 4.5c2 0 3.6 1.1 5 2.8 1.4-1.7 3-2.8 5-2.8 3.8 0 6 3.8 4.5 7.3C19.5 16.4 12 21 12 21Z"/></svg></span>
+            <h3>Friendly &amp; safe</h3>
+            <p>All events are smoke-free, fragrance-free and hate-free. Everyone is welcome.</p>
+          </li>
+        </ul>
+        <p class="center"><a class="link-arrow" href="https://www.missoulafolk.org/why-contradance">Why contra dance?</a></p>
+      </div>
+    </section>
+
+    <!-- ===== Dance styles ===== -->
+    <section class="section" id="styles" aria-labelledby="styles-title">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="styles-title">Ways to dance</h2>
+        </div>
+        <div class="style-grid">
+          <a class="style-card style-contra" href="https://www.missoulafolk.org/dances">
+            <span class="style-when">1st &amp; 3rd Saturdays · Oct–May</span>
+            <h3>Contra Dance</h3>
+            <p>Long lines, live fiddle bands and a caller. The easiest way to meet half the room in one night.</p>
+          </a>
+          <a class="style-card style-english" href="https://www.missoulafolk.org/english-country-dancing">
+            <span class="style-when">2nd Fridays</span>
+            <h3>English Country</h3>
+            <p>Elegant figures to live Renaissance music by More the Merrier. Similar to contra, at a gentler pace.</p>
+          </a>
+          <a class="style-card style-swing" href="https://www.missoulafolk.org/swing">
+            <span class="style-when">1st Wednesdays · Oct–May</span>
+            <h3>Swing &amp; Social</h3>
+            <p>A short intro lesson, then triple-step, lindy, west coast and cowboy swing, with a waltz or tango mixed in.</p>
+          </a>
+          <a class="style-card style-balfolk" href="https://www.missoulafolk.org/balfolk">
+            <span class="style-when">Occasional</span>
+            <h3>Bal Folk &amp; more</h3>
+            <p>European folk dances, sessions, summer dances at Lubrecht Forest, and music jams.</p>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Classes ===== -->
+    <section class="section section-cream" id="classes" aria-labelledby="classes-title">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="classes-title">Dance classes</h2>
+          <a class="link-arrow" href="https://www.missoulafolk.org/classes">Class details</a>
+        </div>
+        <div class="class-grid">
+          <article class="class-card">
+            <span class="tag">Intermediate</span>
+            <h3>English Country Dance</h3>
+            <p class="class-when"><strong>Wednesdays, Jan 6, 13, 20 &amp; 27</strong><br>7:00–8:30 PM</p>
+            <p class="muted">Pre-registration required</p>
+            <a class="btn btn-ink btn-sm" href="https://www.missoulafolk.org/classes">Register</a>
+          </article>
+          <article class="class-card">
+            <span class="tag tag-green">Beginners</span>
+            <h3>English Country Dance</h3>
+            <p class="class-when"><strong>Wednesdays, Feb 3, 10, 17 &amp; 24</strong><br>7:15–8:30 PM</p>
+            <p class="muted">Pre-registration required</p>
+            <a class="btn btn-ink btn-sm" href="https://www.missoulafolk.org/classes">Register</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Bear Hug ===== -->
+    <section class="bearhug" id="bearhug" aria-labelledby="bearhug-title">
+      <div class="wrap bearhug-inner">
+        <div>
+          <p class="eyebrow eyebrow-light">Every September on Flathead Lake</p>
+          <h2 id="bearhug-title">Bear Hug Mountain Festival</h2>
+          <p>A weekend contra dance &amp; music camp: dancing, singing, swimming, canoeing and jamming on the shores of Flathead Lake. Meals and cabins included, or bring a tent or RV.</p>
+          <p>Thanks to everyone who danced with Raven and Goose and the Unstrung String Band in 2026! <strong>Sign up for the newsletter</strong> to hear first when 2027 registration opens.</p>
+          <div class="hero-actions">
+            <a class="btn btn-cream" href="https://www.missoulafolk.org/bearhug">About Bear Hug</a>
+            <a class="btn btn-ghost-light" href="https://www.missoulafolk.org/videos">Watch past years</a>
+          </div>
+        </div>
+        <div class="bearhug-badge" aria-hidden="true">
+          <span>Sept</span><strong>11–13</strong><span>2026</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Support ===== -->
+    <section class="section" id="support" aria-labelledby="support-title">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="support-title">Keep Missoula dancing</h2>
+        </div>
+        <p class="intro">We're a volunteer-run 501(c)(3). Dances only break even, so memberships cover insurance, equipment, hosting and the rest.</p>
+
+        <div class="support-grid">
+          <article class="support-card support-member">
+            <h3>Become a member</h3>
+            <ul class="price-list">
+              <li><span>Individual</span><strong>$25<small>/yr</small></strong></li>
+              <li><span>Family</span><strong>$40<small>/yr</small></strong></li>
+              <li><span>Student / Limited income</span><strong>$15<small>/yr</small></strong></li>
+              <li><span>Sustaining</span><strong>$100<small>/yr</small></strong></li>
+            </ul>
+            <p class="muted small">2-year options available. Pay online with PayPal, at a dance, or mail a check.</p>
+            <a class="btn btn-red" href="https://www.missoulafolk.org/membership">Join or renew</a>
+          </article>
+
+          <article class="support-card">
+            <h3>Volunteer at a dance</h3>
+            <p>Dances don't happen by magic! We need a couple of helpers per dance for set-up, the greeter's table, and take-down.</p>
+            <a class="btn btn-ink" href="mailto:volunteer@missoulafolk.org">Email to volunteer</a>
+          </article>
+
+          <article class="support-card">
+            <h3>Get the newsletter</h3>
+            <p>Dance &amp; music events around town. The newsletter usually has the latest news before the website does.</p>
+            <a class="btn btn-ink" href="https://www.missoulafolk.org/news">Subscribe</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== About ===== -->
+    <section class="section section-cream" id="about" aria-labelledby="about-title">
+      <div class="wrap about-grid">
+        <div>
+          <h2 id="about-title">About us</h2>
+          <p>The Missoula Folklore Society brings people together through traditional dance and music: contra and square dances, English country, swing, bal folk, concerts, jams, and shape-note singing.</p>
+          <p>We partner with the University of Montana Folklore Society to pass the tradition on, including the annual Town &amp; Gown dance and summer dances at Lubrecht Forest.</p>
+          <p><a class="link-arrow" href="https://www.missoulafolk.org/new-logo">Meet the young artist who drew our magpies</a></p>
+        </div>
+        <ul class="quick-links" aria-label="More pages">
+          <li><a href="https://www.missoulafolk.org/calendar">Calendar</a></li>
+          <li><a href="https://www.missoulafolk.org/photos">Photos</a></li>
+          <li><a href="https://www.missoulafolk.org/videos">Videos</a></li>
+          <li><a href="https://www.missoulafolk.org/sessions">Music sessions</a></li>
+          <li><a href="https://www.missoulafolk.org/summer-dances">Summer dances</a></li>
+          <li><a href="https://www.missoulafolk.org/contact">Contact us</a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== Footer ===== -->
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <div>
+        <p class="footer-name">Missoula Folklore Society</p>
+        <p>PO Box 9296<br>Missoula, MT 59806</p>
+        <p class="small">A Montana non-profit 501(c)(3). Memberships and donations may be tax-deductible.</p>
+      </div>
+      <div>
+        <p class="footer-head">Find us</p>
+        <p>Elks Lodge, 2nd-floor ballroom<br>112 N. Pattee St, Missoula</p>
+        <a class="link-arrow light" href="https://maps.google.com/?q=112+N+Pattee+St,+Missoula,+MT">Directions</a>
+      </div>
+      <div>
+        <p class="footer-head">Follow along</p>
+        <div class="social">
+          <a href="https://www.facebook.com/MissoulaFolkloreSociety" aria-label="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 8h3V4h-3c-2.8 0-4 1.7-4 4.3V10H7v4h3v8h4v-8h3l.5-4H14V8.6c0-.4.3-.6.6-.6Z"/></svg></a>
+          <a href="https://www.instagram.com/missoulafolkloresociety/" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7.3A4.7 4.7 0 1 0 12 16.7 4.7 4.7 0 0 0 12 7.3Zm0 7.7a3 3 0 1 1 0-6 3 3 0 0 1 0 6Zm6-7.9a1.1 1.1 0 1 1-2.2 0 1.1 1.1 0 0 1 2.2 0ZM21 8c-.1-1.6-.4-3-1.6-4.2C18.2 2.6 16.8 2.3 15.2 2.2 13.6 2.1 10.4 2.1 8.8 2.2 7.2 2.3 5.8 2.6 4.6 3.8 3.4 5 3.1 6.4 3 8c-.1 1.6-.1 6.4 0 8 .1 1.6.4 3 1.6 4.2 1.2 1.2 2.6 1.5 4.2 1.6 1.6.1 4.8.1 6.4 0 1.6-.1 3-.4 4.2-1.6 1.2-1.2 1.5-2.6 1.6-4.2.1-1.6.1-6.4 0-8Zm-2 9.7a3.3 3.3 0 0 1-1.8 1.8c-1.3.5-4.3.4-5.2.4s-3.9.1-5.2-.4a3.3 3.3 0 0 1-1.8-1.8c-.5-1.3-.4-4.3-.4-5.7s-.1-4.4.4-5.7a3.3 3.3 0 0 1 1.8-1.8c1.3-.5 4.3-.4 5.2-.4s3.9-.1 5.2.4a3.3 3.3 0 0 1 1.8 1.8c.5 1.3.4 4.3.4 5.7s.1 4.4-.4 5.7Z"/></svg></a>
+          <a href="mailto:volunteer@missoulafolk.org" aria-label="Email"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1Zm1 2.4V17h16V7.4l-8 5.3-8-5.3ZM5.6 7 12 11.2 18.4 7H5.6Z"/></svg></a>
+        </div>
+      </div>
+    </div>
+    <div class="wrap footer-bottom">
+      <p>Smoke-free · Fragrance-free · Hate-free</p>
+      <a href="#top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <!-- Mobile quick-action bar -->
+  <nav class="mobile-bar" aria-label="Quick actions">
+    <a href="#upcoming"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 2v2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2h-2V2h-2v2H9V2H7Zm-2 8h14v10H5V10Z"/></svg>Dances</a>
+    <a href="https://maps.google.com/?q=112+N+Pattee+St,+Missoula,+MT"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7Zm0 9.5A2.5 2.5 0 1 1 12 6a2.5 2.5 0 0 1 0 5.5Z"/></svg>Directions</a>
+    <a href="#new"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm1 15h-2v-6h2v6Zm0-8h-2V7h2v2Z"/></svg>New here</a>
+    <a href="#support" class="mobile-bar-cta"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.5-9.2C1 8.3 3.2 4.5 7 4.5c2 0 3.6 1.1 5 2.8 1.4-1.7 3-2.8 5-2.8 3.8 0 6 3.8 4.5 7.3C19.5 16.4 12 21 12 21Z"/></svg>Join</a>
+  </nav>
+
+  <script src="script.js"></script>
+</body>
+</html>
