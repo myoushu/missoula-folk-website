@@ -770,3 +770,21 @@ body:has(.lightbox[open]) { overflow: hidden; }
 /* readable links on colored heroes */
 .page-hero a:not(.btn) { color: var(--ink); font-weight: 700; }
 .hero-brown a:not(.btn) { color: #fff; }
+
+/* ---------- Homepage spotlight ---------- */
+.spotlight-section { padding: 0 0 clamp(3rem, 7vw, 5rem); }
+.spotlight {
+  display: grid; grid-template-columns: 1.35fr 1fr; gap: clamp(1.25rem, 3vw, 2.5rem); align-items: center;
+  background: var(--sky-pale); border: 1px solid #c4e0ec; border-radius: calc(var(--radius) + 6px);
+  padding: clamp(1rem, 2.5vw, 1.5rem);
+}
+.spotlight.no-media { grid-template-columns: 1fr; }
+.spotlight-media { border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow); }
+.spotlight-media img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
+.spotlight-body h2 { font-size: clamp(1.5rem, 1.2rem + 1.3vw, 2.1rem); margin-bottom: .35em; }
+.spotlight-body p:not(.eyebrow) { color: #1f3d49; }
+@media (max-width: 760px) {
+  .spotlight { grid-template-columns: 1fr; padding: .75rem .75rem 1.25rem; }
+  .spotlight-body { padding: 0 .4rem; }
+}
+.section:has(+ .spotlight-section:not([hidden])) { padding-bottom: clamp(2rem, 4vw, 3rem); }

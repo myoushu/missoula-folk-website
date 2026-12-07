@@ -26,6 +26,8 @@ Plain HTML, CSS and JavaScript. No build step, no frameworks.
 
 **Add or change a dance:** edit `events.js`. The homepage ("Next dance" + upcoming list), the Calendar page and the English Country page all read from it. Past events hide automatically.
 
+**Feature something on the homepage (Spotlight):** edit `MFS_SPOTLIGHT` at the top of `events.js`. Give it a title, a sentence or two, a YouTube ID (or an image), and `from` / `until` dates. It appears below "Upcoming dances" and disappears by itself after the `until` date. Only one spotlight shows at a time, so dance times always stay at the top of the page.
+
 **Change the menu or footer:** edit `partials/header.html` or `partials/footer.html`, then run:
 
 ```

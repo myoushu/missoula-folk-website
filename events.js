@@ -12,6 +12,31 @@
      caller, music, notes, link, linkLabel, volunteer: optional
    ========================================================= */
 
+/* =========================================================
+   SPOTLIGHT: one special highlight on the homepage
+   ---------------------------------------------------------
+   Shown below "Upcoming dances", so dance times always come
+   first. Only the first item whose dates include today is
+   shown; it hides itself after `until`. Leave the list empty
+   to show nothing.
+
+     title:   short headline
+     text:    one or two sentences
+     video:   a YouTube ID (the part after "v=" or "youtu.be/")
+     image:   OR a picture instead, e.g. "assets/img/photos/photo-01.jpg"
+     link / linkLabel: optional button
+     from / until: "YYYY-MM-DD" (until = last day shown)
+   ========================================================= */
+window.MFS_SPOTLIGHT = [
+  {
+    title: "Hellgate Contra Club",
+    text: "A new video from Robert Logan featuring the Hellgate Contra Club. Here's to the next generation of Missoula dancers!",
+    video: "F58dkxsLEMU",
+    link: "videos.html", linkLabel: "More videos",
+    from: "2026-11-01", until: "2027-01-31",
+  },
+];
+
 window.MFS_VENUES = {
   elks: {
     name: "Elks Lodge, 2nd-floor ballroom",

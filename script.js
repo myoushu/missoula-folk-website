@@ -255,6 +255,33 @@ if (faqSearch) {
   });
 }
 
+/* ---------- spotlight (homepage) ---------- */
+function renderSpotlight() {
+  const slot = document.getElementById("spotlight");
+  if (!slot) return;
+  const today = new Date(); today.setHours(0, 0, 0, 0);
+  const item = (window.MFS_SPOTLIGHT || []).find((x) =>
+    (!x.from || toDate(`${x.from}T00:00`) <= today) && (!x.until || toDate(`${x.until}T23:59`) >= today));
+  if (!item) return;
+  const media = item.video
+    ? `<div class="video-frame"><button class="yt" data-id="${esc(item.video)}" aria-label="Play video: ${esc(item.title)}" style="background-image:url(https://i.ytimg.com/vi/${esc(item.video)}/hqdefault.jpg)"></button></div>`
+    : item.image ? `<img src="${esc(item.image)}" alt="">` : "";
+  slot.innerHTML = `
+    <div class="wrap">
+      <article class="spotlight${media ? "" : " no-media"}">
+        ${media ? `<div class="spotlight-media">${media}</div>` : ""}
+        <div class="spotlight-body">
+          <p class="eyebrow">Spotlight</p>
+          <h2>${esc(item.title)}</h2>
+          ${item.text ? `<p>${esc(item.text)}</p>` : ""}
+          ${item.link ? `<a class="link-arrow" href="${esc(item.link)}">${esc(item.linkLabel || "Learn more")}</a>` : ""}
+        </div>
+      </article>
+    </div>`;
+  slot.hidden = false;
+}
+
 /* ---------- boot ---------- */
 renderNext();
+renderSpotlight();
 document.querySelectorAll(".event-list").forEach((list) => renderList(list, list.dataset.filter || "all"));
