@@ -40,6 +40,9 @@ That copies them into every page (between the `<!-- @header -->` / `<!-- @footer
 
 **Add a photo:** put a large version in `assets/img/photos/` and a ~640px version in `assets/img/photos/thumbs/`, then copy an `<a>` line in `photos.html`.
 
+## Preview mode (keep it out of Google)
+Every page has `<meta name="robots" content="noindex, nofollow">` near the top so search engines don't list this preview in place of missoulafolk.org. **New pages need this line too.** When the site moves to the real domain, remove it from every page.
+
 ## Files
 - `styles.css`: all styles (colors come from the banner art)
 - `script.js`: menus, event rendering, filters, photo lightbox, click-to-play videos, FAQ search
