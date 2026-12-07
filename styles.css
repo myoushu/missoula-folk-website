@@ -320,7 +320,7 @@ p { margin: 0 0 1em; }
 .bearhug-badge strong { font-family: var(--font-display); font-size: 2.6rem; letter-spacing: 0; text-transform: none; }
 
 /* ---------- Support ---------- */
-.support-grid { display: grid; grid-template-columns: 1.3fr 1fr 1fr; gap: 1rem; }
+.support-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
 .support-card {
   display: flex; flex-direction: column; align-items: flex-start;
   background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 1.6rem;
@@ -367,7 +367,6 @@ p { margin: 0 0 1em; }
 @media (max-width: 1000px) {
   .style-grid { grid-template-columns: repeat(2, 1fr); }
   .support-grid { grid-template-columns: 1fr 1fr; }
-  .support-member { grid-column: 1 / -1; }
 }
 
 @media (max-width: 900px) {
@@ -788,3 +787,12 @@ body:has(.lightbox[open]) { overflow: hidden; }
   .spotlight-body { padding: 0 .4rem; }
 }
 .section:has(+ .spotlight-section:not([hidden])) { padding-bottom: clamp(2rem, 4vw, 3rem); }
+
+/* donate card */
+.support-donate { background: linear-gradient(150deg, var(--fiddle) 0%, #5e2a0c 100%); border-color: transparent; color: #fff; }
+.support-donate h3 { color: #fff; }
+.support-donate p { color: #fbeee3; }
+.support-donate .btn { margin-top: auto; }
+.support-donate .btn .icon { color: var(--red); width: 20px; height: 20px; }
+.support-donate .donate-note { margin: .9rem 0 0; color: #f3dcc9; }
+.support-donate .donate-note a { color: #fff; }
