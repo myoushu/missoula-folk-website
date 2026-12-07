@@ -1,17 +1,48 @@
 # Missoula Folklore Society: website redesign prototype
 
-A modernized, mobile-friendly homepage concept for [missoulafolk.org](https://www.missoulafolk.org/), styled after the society's magpie & fiddle banner.
+A modernized, mobile-friendly redesign of [missoulafolk.org](https://www.missoulafolk.org/), styled after the society's magpie & fiddle banner.
 
-Plain HTML, CSS and JavaScript. No build step.
+Live preview: https://myoushu.github.io/missoula-folk-website/
+
+Plain HTML, CSS and JavaScript. No build step, no frameworks.
+
+## Pages
+| Page | File |
+| --- | --- |
+| Home | `index.html` |
+| Calendar | `calendar.html` |
+| Why contra dance? | `why-contra.html` |
+| English country dance & classes | `english-country.html` |
+| Summer dances at Lubrecht | `summer-dances.html` |
+| Music sessions | `sessions.html` |
+| Dance FAQ | `faq.html` |
+| Bear Hug Mountain Festival | `bearhug.html` |
+| Photos | `photos.html` |
+| Videos | `videos.html` |
+| Membership | `membership.html` |
+| Contact | `contact.html` |
+
+## Common updates
+
+**Add or change a dance:** edit `events.js`. The homepage ("Next dance" + upcoming list), the Calendar page and the English Country page all read from it. Past events hide automatically.
+
+**Change the menu or footer:** edit `partials/header.html` or `partials/footer.html`, then run:
+
+```
+python3 tools/sync_partials.py
+```
+
+That copies them into every page (between the `<!-- @header -->` / `<!-- @footer -->` markers) and highlights the current page in the menu.
+
+**Add a video:** copy a `<article class="video-card">` block in `videos.html` and change the YouTube ID in `data-id`.
+
+**Add a photo:** put a large version in `assets/img/photos/` and a ~640px version in `assets/img/photos/thumbs/`, then copy an `<a>` line in `photos.html`.
 
 ## Files
-- `index.html`: page content
-- `styles.css`: styles (colors are pulled from the banner art)
-- `script.js`: the upcoming-events list, filters, "Add to calendar", and mobile menu
-- `assets/logo-banner.jpg`: the banner art
-
-## Updating dances
-Edit the `EVENTS` list at the top of `script.js`. Past events hide automatically, and the soonest upcoming dance becomes the "Next dance" card.
+- `styles.css`: all styles (colors come from the banner art)
+- `script.js`: menus, event rendering, filters, photo lightbox, click-to-play videos, FAQ search
+- `events.js`: the event list
+- `assets/`: banner art and photos
 
 ## Preview locally
 Open `index.html` in a browser.

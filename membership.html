@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Membership: Join or Renew · Missoula Folklore Society</title>
+  <meta name="description" content="Join or renew your Missoula Folklore Society membership. Individual $25, Family $40, Student and Limited Income $15, Sustaining $100.">
+  <meta name="theme-color" content="#3394b9">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT@9..144,500..800,100&family=Figtree:ital,wght@0,400..800;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    .tiers { display: grid; grid-template-columns: repeat(5, 1fr); gap: .8rem; }
+    .tier { background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 1.25rem 1.1rem; display: flex; flex-direction: column; }
+    .tier h3 { font-size: 1.1rem; margin: 0 0 .5rem; }
+    .tier .amt { font-family: var(--font-display); font-weight: 800; font-size: 2.2rem; line-height: 1; }
+    .tier .amt small { font: 400 .9rem var(--font-body); color: var(--muted); }
+    .tier .two { margin: .4rem 0 0; font-size: .92rem; color: var(--muted); }
+    .tier .who { margin: .8rem 0 0; font-size: .92rem; color: #3d3833; }
+    .tier.featured { border: 2px solid var(--sky-deep); background: var(--sky-pale); position: relative; }
+    .benefits { display: grid; grid-template-columns: repeat(5, 1fr); gap: .6rem; list-style: none; padding: 0; margin: 0 0 1.5rem; }
+    .benefits li { background: #fff; border: 1px solid var(--line); border-radius: 14px; padding: 1rem; text-align: center; }
+    .benefits strong { display: block; font-family: var(--font-display); font-size: 2rem; line-height: 1; color: var(--fiddle); }
+    .benefits span { font-size: .9rem; color: #3d3833; }
+    @media (max-width: 1000px) { .tiers, .benefits { grid-template-columns: repeat(2, 1fr); } .tier:last-child { grid-column: 1 / -1; } }
+  </style>
+</head>
+<body>
+  <!-- @header -->
+<a class="skip" href="#main">Skip to main content</a>
+<header class="site-header" id="top">
+  <div class="wrap header-inner">
+    <a class="brand" href="index.html" aria-label="Missoula Folklore Society home">
+      <span class="brand-mark" aria-hidden="true"><img src="assets/logo-banner.jpg" alt=""></span>
+      <span class="brand-text">Missoula<br>Folklore Society</span>
+    </a>
+
+    <nav class="main-nav" id="main-nav" aria-label="Main">
+      <ul>
+        <li><a href="calendar.html">Calendar</a></li>
+        <li class="has-sub">
+          <button class="sub-toggle" aria-expanded="false">Dances</button>
+          <ul class="sub">
+            <li><a href="why-contra.html">Contra dancing</a></li>
+            <li><a href="english-country.html">English country &amp; classes</a></li>
+            <li><a href="summer-dances.html">Summer dances at Lubrecht</a></li>
+            <li><a href="sessions.html">Music sessions</a></li>
+            <li><a href="faq.html">Dance FAQ</a></li>
+          </ul>
+        </li>
+        <li><a href="bearhug.html">Bear Hug</a></li>
+        <li class="has-sub">
+          <button class="sub-toggle" aria-expanded="false">Photos &amp; Videos</button>
+          <ul class="sub">
+            <li><a href="photos.html">Photos</a></li>
+            <li><a href="videos.html">Videos</a></li>
+          </ul>
+        </li>
+        <li><a href="contact.html">Contact</a></li>
+        <li class="nav-cta"><a class="btn btn-red" href="membership.html">Join / Renew</a></li>
+      </ul>
+    </nav>
+
+    <button class="menu-toggle" aria-expanded="false" aria-controls="main-nav">
+      <span class="menu-icon" aria-hidden="true"></span>
+      <span class="menu-label">Menu</span>
+    </button>
+  </div>
+</header>
+<!-- /@header -->
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="wrap page-hero-grid">
+        <div>
+          <p class="eyebrow">Membership</p>
+          <h1>Keep Missoula dancing</h1>
+          <p class="lede">Our dances only break even. Memberships pay for everything else that keeps the music going, and they're a vote of confidence in the volunteers who make it happen.</p>
+          <div class="hero-actions">
+            <a class="btn btn-red" href="#join">Join or renew</a>
+            <a class="btn btn-ghost" href="#why">Why it matters</a>
+          </div>
+        </div>
+        <div class="page-hero-img">
+          <img src="assets/img/membership-dancers.jpg" width="1400" height="772" alt="Dancers in a circle at a Missoula contra dance">
+        </div>
+      </div>
+    </section>
+
+    <!-- Tiers -->
+    <section class="section" id="join">
+      <div class="wrap">
+        <div class="section-head"><h2>Choose your membership</h2></div>
+        <div class="tiers">
+          <article class="tier featured">
+            <h3>Individual</h3>
+            <div class="amt">$25<small> / year</small></div>
+            <p class="two">or $40 for 2 years</p>
+          </article>
+          <article class="tier">
+            <h3>Family</h3>
+            <div class="amt">$40<small> / year</small></div>
+            <p class="two">or $70 for 2 years</p>
+          </article>
+          <article class="tier">
+            <h3>Student</h3>
+            <div class="amt">$15<small> / year</small></div>
+            <p class="two">or $25 for 2 years</p>
+          </article>
+          <article class="tier">
+            <h3>Limited income</h3>
+            <div class="amt">$15<small> / year</small></div>
+            <p class="two">or $25 for 2 years</p>
+          </article>
+          <article class="tier">
+            <h3>Sustaining</h3>
+            <div class="amt">$100<small> / year</small></div>
+            <p class="two">or $200 for 2 years</p>
+            <p class="who">For those who can give a little extra. Thank you!</p>
+          </article>
+        </div>
+        <p class="muted" style="margin-top:1rem">Memberships now run for a <strong>full year from the day you join or renew</strong> (they used to run Oct 1 to Sept 30).</p>
+
+        <div class="card-grid" style="margin-top:2rem">
+          <div class="card card-sky">
+            <h3>Online</h3>
+            <p>Fill out the short membership form, then pay with PayPal.</p>
+            <a class="btn btn-red" href="https://www.missoulafolk.org/membership#join">Join online</a>
+          </div>
+          <div class="card">
+            <h3>At a dance</h3>
+            <p>Stop by the greeter's table at any contra dance. Cash and Venmo accepted.</p>
+            <a class="link-arrow" href="calendar.html">Next contra</a>
+          </div>
+          <div class="card">
+            <h3>By check</h3>
+            <p>Fill out the online form and choose “Check,” then mail it to:<br><strong>Missoula Folklore Society<br>PO Box 9296, Missoula, MT 59807</strong></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why -->
+    <section class="section section-cream" id="why">
+      <div class="wrap">
+        <div class="section-head"><h2>What your membership supports</h2></div>
+        <ul class="benefits">
+          <li><strong>18</strong><span>contra dances</span></li>
+          <li><strong>8</strong><span>English country dances</span></li>
+          <li><strong>8</strong><span>swing dances</span></li>
+          <li><strong>1</strong><span>Bear Hug Mountain Festival</span></li>
+          <li><strong>1</strong><span>Jane Austen's Night Out ball</span></li>
+        </ul>
+        <div class="two-col">
+          <div class="prose">
+            <p>Callers, bands, sound techs and venues are paid from what comes in at the door. But MFS also has fixed costs: insurance, advertising, bank and PayPal/Square fees, printing, the PO box, web hosting, software, equipment and supplies. Last year those came to <strong>$1,630.62</strong>, covered entirely by memberships.</p>
+            <p>Our pay-what-you-can donation at the door <strong>doesn't replace</strong> membership income. We still need members! And the important thing is to dance.</p>
+          </div>
+          <div class="prose">
+            <p>Members also get special member events: potlucks, bonfires and more. And you'll be supporting a community that volunteers <strong>over 2,200 hours a year</strong> to make these events happen.</p>
+            <p>MFS is a Montana non-profit 501(c)(3); memberships and donations may be tax-deductible (check with your tax advisor). Need a receipt? Email <a href="mailto:treasurer@missoulafolk.org">treasurer@missoulafolk.org</a>.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section">
+      <div class="wrap">
+        <div class="section-head"><h2>Membership questions</h2></div>
+        <div class="accordion" style="max-width:820px">
+          <details>
+            <summary>Is there a reduced rate?</summary>
+            <div class="answer"><p>Yes! Student and Limited Income memberships are $15 a year or $25 for two years.</p></div>
+          </details>
+          <details>
+            <summary>Do I need to be a member to come to a dance?</summary>
+            <div class="answer"><p>Not at all. Everyone is welcome at every dance on a pay-what-you-can basis. Membership is how we cover the costs that door donations don't.</p></div>
+          </details>
+          <details>
+            <summary>When does my membership expire?</summary>
+            <div class="answer"><p>One year (or two) from the day you join or renew. Not sure when you last renewed? Email <a href="mailto:membership@missoulafolk.org">membership@missoulafolk.org</a>.</p></div>
+          </details>
+          <details>
+            <summary>Can I just make a donation?</summary>
+            <div class="answer"><p>Absolutely, and thank you! Donations to MFS may be tax-deductible. You can donate online alongside your membership or mail a check to PO Box 9296, Missoula, MT 59807.</p></div>
+          </details>
+          <details>
+            <summary>Got ideas for making membership better?</summary>
+            <div class="answer"><p>We'd love to hear them, especially from new members. <a href="contact.html">Get in touch</a>.</p></div>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- @footer -->
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <p class="footer-name">Missoula Folklore Society</p>
+      <p>PO Box 9296<br>Missoula, MT 59807</p>
+      <p class="small">A Montana non-profit 501(c)(3). Memberships and donations may be tax-deductible.</p>
+    </div>
+    <div>
+      <p class="footer-head">Find us</p>
+      <p>Elks Lodge, 2nd-floor ballroom<br>112 N. Pattee St, Missoula</p>
+      <a class="link-arrow light" href="https://maps.google.com/?q=112+N+Pattee+St,+Missoula,+MT">Directions</a>
+    </div>
+    <div>
+      <p class="footer-head">Explore</p>
+      <ul class="footer-links">
+        <li><a href="calendar.html">Calendar</a></li>
+        <li><a href="faq.html">Dance FAQ</a></li>
+        <li><a href="membership.html">Membership</a></li>
+        <li><a href="bearhug.html">Bear Hug</a></li>
+        <li><a href="photos.html">Photos</a></li>
+        <li><a href="videos.html">Videos</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+    <div>
+      <p class="footer-head">Follow along</p>
+      <div class="social">
+        <a href="https://www.facebook.com/MissoulaFolkloreSociety" aria-label="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 8h3V4h-3c-2.8 0-4 1.7-4 4.3V10H7v4h3v8h4v-8h3l.5-4H14V8.6c0-.4.3-.6.6-.6Z"/></svg></a>
+        <a href="https://www.instagram.com/missoulafolkloresociety/" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7.3A4.7 4.7 0 1 0 12 16.7 4.7 4.7 0 0 0 12 7.3Zm0 7.7a3 3 0 1 1 0-6 3 3 0 0 1 0 6Zm6-7.9a1.1 1.1 0 1 1-2.2 0 1.1 1.1 0 0 1 2.2 0ZM21 8c-.1-1.6-.4-3-1.6-4.2C18.2 2.6 16.8 2.3 15.2 2.2 13.6 2.1 10.4 2.1 8.8 2.2 7.2 2.3 5.8 2.6 4.6 3.8 3.4 5 3.1 6.4 3 8c-.1 1.6-.1 6.4 0 8 .1 1.6.4 3 1.6 4.2 1.2 1.2 2.6 1.5 4.2 1.6 1.6.1 4.8.1 6.4 0 1.6-.1 3-.4 4.2-1.6 1.2-1.2 1.5-2.6 1.6-4.2.1-1.6.1-6.4 0-8Zm-2 9.7a3.3 3.3 0 0 1-1.8 1.8c-1.3.5-4.3.4-5.2.4s-3.9.1-5.2-.4a3.3 3.3 0 0 1-1.8-1.8c-.5-1.3-.4-4.3-.4-5.7s-.1-4.4.4-5.7a3.3 3.3 0 0 1 1.8-1.8c1.3-.5 4.3-.4 5.2-.4s3.9-.1 5.2.4a3.3 3.3 0 0 1 1.8 1.8c.5 1.3.4 4.3.4 5.7s.1 4.4-.4 5.7Z"/></svg></a>
+        <a href="https://www.youtube.com/@balanceandswing" aria-label="YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 8.2a3 3 0 0 0-2.1-2.1C18 5.6 12 5.6 12 5.6s-6 0-7.9.5A3 3 0 0 0 2 8.2 31 31 0 0 0 1.6 12 31 31 0 0 0 2 15.8a3 3 0 0 0 2.1 2.1c1.9.5 7.9.5 7.9.5s6 0 7.9-.5a3 3 0 0 0 2.1-2.1c.3-1.2.4-2.5.4-3.8s-.1-2.6-.4-3.8ZM10 15V9l5.2 3L10 15Z"/></svg></a>
+        <a href="contact.html" aria-label="Contact us"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1Zm1 2.4V17h16V7.4l-8 5.3-8-5.3ZM5.6 7 12 11.2 18.4 7H5.6Z"/></svg></a>
+      </div>
+    </div>
+  </div>
+  <div class="wrap footer-bottom">
+    <p>Smoke-free · Fragrance-free · Hate-free</p>
+    <a href="#top">Back to top ↑</a>
+  </div>
+</footer>
+
+<nav class="mobile-bar" aria-label="Quick actions">
+  <a href="calendar.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 2v2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2h-2V2h-2v2H9V2H7Zm-2 8h14v10H5V10Z"/></svg>Calendar</a>
+  <a href="https://maps.google.com/?q=112+N+Pattee+St,+Missoula,+MT"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7Zm0 9.5A2.5 2.5 0 1 1 12 6a2.5 2.5 0 0 1 0 5.5Z"/></svg>Directions</a>
+  <a href="faq.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm1 15h-2v-6h2v6Zm0-8h-2V7h2v2Z"/></svg>FAQ</a>
+  <a href="membership.html" class="mobile-bar-cta"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.5-9.2C1 8.3 3.2 4.5 7 4.5c2 0 3.6 1.1 5 2.8 1.4-1.7 3-2.8 5-2.8 3.8 0 6 3.8 4.5 7.3C19.5 16.4 12 21 12 21Z"/></svg>Join</a>
+</nav>
+<!-- /@footer -->
+
+  <script src="script.js"></script>
+</body>
+</html>
